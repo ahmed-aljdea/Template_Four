@@ -1,0 +1,42 @@
+.d-flex{
+    display: flex;
+}
+.align-center{
+    align-items: center;
+}
+.relative{
+    position: relative;
+}
+/* *Start padding + margin */
+.p-20{
+    padding: 20px;
+}
+.p-10{
+    padding: 10px;
+}
+.m-20{
+    margin: 20px;
+}
+.mt-0{
+    margin-top: 0;
+}
+red-6{
+    border-radius: 6px;
+}
+/* *End padding + margin + Border */
+/* *Start Colors */
+.bg-white{
+    background-color: #fff;
+}
+.c-black{
+    color: #000;
+}
+/* *End Colors */
+/* *Start Fonts */
+.text-c{
+    text-align: center;
+}
+.fs-14{
+    font-size: 14px;
+}
+/* *End Fonts */
