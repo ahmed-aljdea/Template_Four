@@ -1,20 +1,20 @@
-.d-flex{
+.d-flex {
     display: flex;
 }
-.align-center{
+.align-center {
     align-items: center;
 }
-.relative{
+.relative {
     position: relative;
 }
-/* *Start padding + margin */
-.p-20{
+/* *Start padding + margin + width */
+.p-20 {
     padding: 20px;
 }
-.p-10{
+.p-10 {
     padding: 10px;
 }
-.m-20{
+.m-20 {
     margin: 20px;
 }
 .mt-0{
@@ -22,6 +22,9 @@
 }
 .red-6{
     border-radius: 6px;
+}
+.w-full{
+    width: 100%;
 }
 /* *End padding + margin + Border */
 /* *Start Colors */
@@ -40,3 +43,10 @@
     font-size: 14px;
 }
 /* *End Fonts */
+/* *Start components */
+.between-flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+/* *End components */

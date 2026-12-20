@@ -1,3 +1,11 @@
+:root {
+    --blue-color: #0075ff;
+    --blue-alt-color: #0d69d5;
+    --orange-color: #f59e0b;
+    --green-color: #22c55e;
+    --red-color: #f44336;
+    --grey-color: #888;
+}
 *{
     box-sizing: border-box;
 }
@@ -80,3 +88,53 @@ ul{
     }
 }
 /* *End Sidebar */
+/* *Start Content */
+.content{
+    overflow: hidden;
+}
+.head .search::before {
+    font-family: "Font Awesome 7 Free";
+    content: "\f002";
+    font-weight: 900;
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 14px;
+    color: var(--grey-color);
+}
+.head .search input{
+        border: 1px solid #ccc;
+        border-radius: 13px;
+        margin-left: 5px;
+        padding-left: 20px;
+        width: fit-content;
+        transition: width 0.3s;
+        font-size: 13px;
+        text-align: center;
+}
+.head .search input:focus{
+    width: 200px;
+}
+.head .search input:focus::placeholder {
+    color: transparent;
+    font-size: 10px;
+}
+.head .icons .notification:before{
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: var(--red-color);
+    border-radius: 50%;
+    left: 13px;
+    top: 3px;
+}
+.head .icons .avatar{
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+/* *End Content */
