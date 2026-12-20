@@ -1,3 +1,12 @@
+:root {
+    --blue-color: #0075ff;
+    --blue-alt-color: #0d69d5;
+    --orange-color: #f59e0b;
+    --green-color: #22c55e;
+    --red-color: #f44336;
+    --grey-color: #888;
+}
+/* *Start flex+position */
 .d-flex {
     display: flex;
 }
@@ -7,6 +16,15 @@
 .relative {
     position: relative;
 }
+/* *End flex+position */
+/* *Start grid */
+.d-grid {
+    display: grid;
+}
+.gap-20 {
+    gap: 20px;
+}
+/* *End grid */
 /* *Start padding + margin + width */
 .p-20 {
     padding: 20px;
@@ -22,6 +40,9 @@
 }
 .red-6{
     border-radius: 6px;
+}
+.rad-10{
+    border-radius: 10px;
 }
 .w-full{
     width: 100%;
@@ -50,3 +71,13 @@
     justify-content: space-between;
 }
 /* *End components */
+/* *Start responsive */
+@media (max-width: 768px) {
+.text-c-mobile{
+    text-align: center;
+}
+.block-mobile{
+    display: block;
+}
+}
+/* *End responsive */

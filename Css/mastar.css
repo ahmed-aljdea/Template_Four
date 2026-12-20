@@ -1,11 +1,4 @@
-:root {
-    --blue-color: #0075ff;
-    --blue-alt-color: #0d69d5;
-    --orange-color: #f59e0b;
-    --green-color: #22c55e;
-    --red-color: #f44336;
-    --grey-color: #888;
-}
+
 *{
     box-sizing: border-box;
 }
@@ -24,7 +17,12 @@ ul{
     padding: 0;
 }
 ::-webkit-scrollbar{
-    width: 15px;
+    width: 7px;
+}
+@media (max-width: 768px) {
+::-webkit-scrollbar {
+        width: 4px;
+    }
 }
 ::-webkit-scrollbar-track{
     background-color: #f1f5f9;
@@ -167,5 +165,17 @@ ul{
     .page h1::after{
         width: 80px;
         background-color: #cacaca;
+    }
+    .wrapper{
+        grid-template-columns:repeat(auto-fill, minmax(450px, 1fr));
+        margin-right: 20px;
+        margin-left: 20px;
+    }
+    @media (max-width: 767px) {
+        .wrapper{
+            grid-template-columns:minmax(200px, 1fr);
+            margin-right: 10px;
+            margin-left: 10px;
+        }
     }
 /* *End Content */
