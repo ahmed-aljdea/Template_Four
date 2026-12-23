@@ -179,3 +179,44 @@ ul{
         }
     }
 /* *End Content */
+/* *Start Welcome */
+.welcome {
+    overflow: hidden;
+}
+.welcome .intro img {
+        width: 155px;
+        margin-bottom: -16px;
+        }
+.welcome .avatar {
+        width: 55px;
+        height: 55px;
+        border-radius: 50%;
+        border: 2px solid #fff;
+        box-shadow: 0 0 10px rgb(0 0 0 / 10%);
+        margin-top: -30px;
+        margin-left: 10px; 
+}
+.welcome .body {
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+.welcome .body > div {
+    flex: 1;
+}
+.welcome .visit {
+    margin: 0 15px 15px auto;
+    margin-bottom: 50px;
+    transition: 0.3s;
+}
+.welcome .visit:hover {
+    background-color: var(--blue-alt-color);
+}
+@media (max-width: 768px) {
+    .welcome .intro  {
+        padding-bottom: 10px;
+    }
+        .welcome .body > div:not(:last-child) {
+            margin-bottom: 20px;
+        }
+}
+/* *End Welcome */
